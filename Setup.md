@@ -12,5 +12,5 @@ Add to your PATH
 
 Install virtualenv
 
-`pip3.8 install virtualenv`
+`pip3.8 install virtualenv`  
 `pip3.8 list`
