@@ -14,3 +14,13 @@ Install virtualenv
 
 `pip3.8 install virtualenv`  
 `pip3.8 list`
+
+Create virtual environment
+
+`python3.8 virtualenv name`  
+`source name/bin/activate`  
+`deactivate`
+
+Install package
+
+`pip install jupyter matplotlib numpy pandas scipy scikit-learn`
