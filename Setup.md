@@ -17,8 +17,9 @@ Install virtualenv
 
 Create virtual environment
 
-`python3.8 virtualenv name`  
-`source name/bin/activate`  
+`mkdir name && cd name`  
+`python3.8 virtualenv venv`  
+`source venv/bin/activate`  
 `deactivate`
 
 Install package
