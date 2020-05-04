@@ -1,7 +1,11 @@
 # MacOS
-**Install by brew**
-`brew search python`
+
+Install by brew
+
+`brew search python`  
 `brew install python@3.8`
-Add to your PATH:
-`brew info python@3.8`
-`echo 'export PATH="/usr/local/opt/python@3.8/bin:$PATH"' >> ~/.zshrc`
+ 
+Add to your PATH
+
+`brew info python@3.8`  
+`echo 'export PATH="/usr/local/opt/python@3.8/bin:$PATH"' >> ~/.zshrc`  
