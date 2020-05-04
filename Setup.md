@@ -18,14 +18,15 @@ Install virtualenv
 Create virtual environment
 
 `mkdir name && cd name`  
-`python3.8 virtualenv venv`  
+`python3.8 -m virtualenv venv`  
 `source venv/bin/activate`  
+`python --version`  
 `deactivate`
 
 Install package
 
-`pip install jupyter matplotlib numpy pandas scipy scikit-learn`
+`python -m pip install jupyter matplotlib numpy pandas scipy scikit-learn`
 
 Requirements
 
-`pip freeze > requirements.txt`
+`python -m pip freeze > requirements.txt`
