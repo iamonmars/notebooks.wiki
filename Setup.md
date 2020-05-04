@@ -24,3 +24,7 @@ Create virtual environment
 Install package
 
 `pip install jupyter matplotlib numpy pandas scipy scikit-learn`
+
+Requirements
+
+pip freeze > requirements.txt
